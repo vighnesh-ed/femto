@@ -1,0 +1,6 @@
+model,lobo_selected_epochs,training_epochs,parameter_count,model_size_kb,epoch_selection_duration_s,train_duration_mean_s,train_duration_std_s,inference_duration_mean_s,inference_duration_std_s,inference_latency_ms_mean,runs
+cnn1d,4,2,39649,154.8800,233.4500,2.6707,0.4663,0.4030,0.0377,0.0236,3
+cnn_lstm,1,1,41505,162.1300,664.0000,2.3907,2.0476,0.6740,0.4165,0.0396,3
+gru,1,1,5729,22.3800,356.1300,2.5523,0.0208,0.7140,0.1087,0.0419,3
+lstm,1,1,7457,29.1300,264.4100,1.4063,0.0930,0.3320,0.0026,0.0195,3
+mlp,1,1,87681,342.5000,109.7400,0.6487,0.1647,0.1333,0.0188,0.0078,3
